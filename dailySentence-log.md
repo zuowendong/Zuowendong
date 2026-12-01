@@ -1807,3 +1807,5 @@ There are no easy answers; there's only living through the questions. 生活没�
 It is often easier to ask for forgiveness than to ask for permission. 寻求谅解常常比寻求许可更简单。
 
 Put your heart, mind, intellect and soul even to your smallest acts. This is the secret of success. 把你的全身心，灵魂都投入到你所做的最微小的事上。那是成功的秘诀。
+
+People rarely succeed unless they have fun in what they are doing. 若不能在所做之事中寻到快乐，人便难以成功。
