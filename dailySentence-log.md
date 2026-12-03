@@ -1811,3 +1811,5 @@ Put your heart, mind, intellect and soul even to your smallest acts. This is the
 People rarely succeed unless they have fun in what they are doing. 若不能在所做之事中寻到快乐，人便难以成功。
 
 And so rock bottom became the solid foundation on which I rebuilt my life. 人生的低谷成为了我重建生活的坚实基础。
+
+Personality is to a man what perfume is to a flower. 个性之于人正如芳香之于花。
