@@ -1815,3 +1815,5 @@ And so rock bottom became the solid foundation on which I rebuilt my life. 人�
 Personality is to a man what perfume is to a flower. 个性之于人正如芳香之于花。
 
 Personality is to a man what perfume is to a flower. 个性之于人正如芳香之于花。
+
+Hold fast to dreams, for if dreams die life is a broken-winged bird that cannot fly. 紧握梦想吧！因为一旦梦想死亡，生活就会沦为一只折翼的鸟儿，无法飞翔。

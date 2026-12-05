@@ -10,4 +10,4 @@ A Front-End Developer
 <!--
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Zuowendong&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
 -->
-Today is December 4, 2026, let's keep going! As the saying goes. Personality is to a man what perfume is to a flower.
+Today is December 5, 2026, let's keep going! As the saying goes. Hold fast to dreams, for if dreams die life is a broken-winged bird that cannot fly.
