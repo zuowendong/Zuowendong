@@ -1817,3 +1817,5 @@ Personality is to a man what perfume is to a flower. 个性之于人正如芳香
 Personality is to a man what perfume is to a flower. 个性之于人正如芳香之于花。
 
 Hold fast to dreams, for if dreams die life is a broken-winged bird that cannot fly. 紧握梦想吧！因为一旦梦想死亡，生活就会沦为一只折翼的鸟儿，无法飞翔。
+
+The only real security that a man can have in this world is a reserve of knowledge, experience and ability. 在这个世界上，唯一能够给人带来真正安全的，是知识、经验和能力的储备。

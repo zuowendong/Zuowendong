@@ -10,4 +10,4 @@ A Front-End Developer
 <!--
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Zuowendong&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
 -->
-Today is December 5, 2026, let's keep going! As the saying goes. Hold fast to dreams, for if dreams die life is a broken-winged bird that cannot fly.
+Today is December 6, 2026, let's keep going! As the saying goes. The only real security that a man can have in this world is a reserve of knowledge, experience and ability.
