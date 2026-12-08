@@ -1821,3 +1821,5 @@ Hold fast to dreams, for if dreams die life is a broken-winged bird that cannot 
 The only real security that a man can have in this world is a reserve of knowledge, experience and ability. 在这个世界上，唯一能够给人带来真正安全的，是知识、经验和能力的储备。
 
 Remember to keep the mind calm in difficult moments. 遇到困难时，记得保持冷静。
+
+You miss 100% of the shots you don't take. 你不去射门的话，就百分之百进不了球。
