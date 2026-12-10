@@ -1823,3 +1823,5 @@ The only real security that a man can have in this world is a reserve of knowled
 Remember to keep the mind calm in difficult moments. 遇到困难时，记得保持冷静。
 
 You miss 100% of the shots you don't take. 你不去射门的话，就百分之百进不了球。
+
+What is right is not always popular, and what is popular is not always right. 对的事不见得都受欢迎，受欢迎的事不见得都是对的。
