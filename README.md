@@ -10,4 +10,4 @@ A Front-End Developer
 <!--
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Zuowendong&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
 -->
-Today is December 10, 2026, let's keep going! As the saying goes. What is right is not always popular, and what is popular is not always right.
+Today is December 11, 2026, let's keep going! As the saying goes. Your past is not your potential. In any hour you can choose to liberate the future.
