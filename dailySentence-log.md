@@ -1827,3 +1827,5 @@ You miss 100% of the shots you don't take. 你不去射门的话，就百分之�
 What is right is not always popular, and what is popular is not always right. 对的事不见得都受欢迎，受欢迎的事不见得都是对的。
 
 Your past is not your potential. In any hour you can choose to liberate the future. 你的潜力不在于过去，你随时都可以去解放未来。
+
+The trouble with talking too fast is you may say something you haven't thought of yet. 说话太快的问题是，你说出口的可能是你还没考虑过的。
