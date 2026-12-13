@@ -10,4 +10,4 @@ A Front-End Developer
 <!--
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Zuowendong&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
 -->
-Today is December 12, 2026, let's keep going! As the saying goes. The trouble with talking too fast is you may say something you haven't thought of yet.
+Today is December 13, 2026, let's keep going! As the saying goes. The charm of sunset makes me want to scurry home.
