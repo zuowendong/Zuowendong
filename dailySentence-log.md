@@ -1831,3 +1831,5 @@ Your past is not your potential. In any hour you can choose to liberate the futu
 The trouble with talking too fast is you may say something you haven't thought of yet. 说话太快的问题是，你说出口的可能是你还没考虑过的。
 
 The charm of sunset makes me want to scurry home. 日落的魅力，让我想快步赶回家。
+
+Even the darkest night will end and the sun will rise. 即便是漫漫长夜，太阳也终将升起。
