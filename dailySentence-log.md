@@ -1833,3 +1833,5 @@ The trouble with talking too fast is you may say something you haven't thought o
 The charm of sunset makes me want to scurry home. 日落的魅力，让我想快步赶回家。
 
 Even the darkest night will end and the sun will rise. 即便是漫漫长夜，太阳也终将升起。
+
+Never assume that you're stuck with the way things are. Life changes, and so can you. 永远别认为你无法摆脱现状，人生会改变，你也会。
