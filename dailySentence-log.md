@@ -1837,3 +1837,5 @@ Even the darkest night will end and the sun will rise. 即便是漫漫长夜，�
 Never assume that you're stuck with the way things are. Life changes, and so can you. 永远别认为你无法摆脱现状，人生会改变，你也会。
 
 Never assume that you're stuck with the way things are. Life changes, and so can you. 永远别认为你无法摆脱现状，人生会改变，你也会。
+
+If you really want to do something, you'll find a way. If you don't, you'll find an excuse. 只要想做，就能找到办法；如果不想，找到的便只是借口。
