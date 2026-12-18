@@ -1839,3 +1839,5 @@ Never assume that you're stuck with the way things are. Life changes, and so can
 Never assume that you're stuck with the way things are. Life changes, and so can you. 永远别认为你无法摆脱现状，人生会改变，你也会。
 
 If you really want to do something, you'll find a way. If you don't, you'll find an excuse. 只要想做，就能找到办法；如果不想，找到的便只是借口。
+
+Men are disturbed not by things, but by the view which they take of them. 扰人的，不是事情本身，而是如何看待事情。
