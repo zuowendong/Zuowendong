@@ -10,4 +10,4 @@ A Front-End Developer
 <!--
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Zuowendong&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
 -->
-Today is December 18, 2026, let's keep going! As the saying goes. Men are disturbed not by things, but by the view which they take of them.
+Today is December 19, 2026, let's keep going! As the saying goes. Human beings can alter their lives by altering their attitude of mind.

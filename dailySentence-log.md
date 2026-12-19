@@ -1841,3 +1841,5 @@ Never assume that you're stuck with the way things are. Life changes, and so can
 If you really want to do something, you'll find a way. If you don't, you'll find an excuse. 只要想做，就能找到办法；如果不想，找到的便只是借口。
 
 Men are disturbed not by things, but by the view which they take of them. 扰人的，不是事情本身，而是如何看待事情。
+
+Human beings can alter their lives by altering their attitude of mind. 人若改变心态，便能改变生活。
