@@ -10,4 +10,4 @@ A Front-End Developer
 <!--
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Zuowendong&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
 -->
-Today is December 19, 2026, let's keep going! As the saying goes. Human beings can alter their lives by altering their attitude of mind.
+Today is December 20, 2026, let's keep going! As the saying goes. Kindness is the language which the deaf can hear and the blind can see.
