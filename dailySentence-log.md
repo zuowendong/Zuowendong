@@ -1845,3 +1845,5 @@ Men are disturbed not by things, but by the view which they take of them. 扰人
 Human beings can alter their lives by altering their attitude of mind. 人若改变心态，便能改变生活。
 
 Kindness is the language which the deaf can hear and the blind can see. 善良是一种语言，失聪者能听到，目盲者能看到。
+
+Don't find a fault. Find a remedy. 别纠缠于谁对谁错，重要的是找到解决办法。
