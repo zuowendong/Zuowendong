@@ -1847,3 +1847,5 @@ Human beings can alter their lives by altering their attitude of mind. 人若改
 Kindness is the language which the deaf can hear and the blind can see. 善良是一种语言，失聪者能听到，目盲者能看到。
 
 Don't find a fault. Find a remedy. 别纠缠于谁对谁错，重要的是找到解决办法。
+
+Whoever is careless with the truth in small matters cannot be trusted with important matters. 凡在小事上对真理持轻率态度的人，在大事上就不能被委以信任。
