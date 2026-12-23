@@ -1849,3 +1849,5 @@ Kindness is the language which the deaf can hear and the blind can see. 善良�
 Don't find a fault. Find a remedy. 别纠缠于谁对谁错，重要的是找到解决办法。
 
 Whoever is careless with the truth in small matters cannot be trusted with important matters. 凡在小事上对真理持轻率态度的人，在大事上就不能被委以信任。
+
+Until you make peace with who you are, you'll never be content with what you have. 只有与真实的自己和平相处，才能对自己所拥有的感到满足。
