@@ -1851,3 +1851,5 @@ Don't find a fault. Find a remedy. 别纠缠于谁对谁错，重要的是找到
 Whoever is careless with the truth in small matters cannot be trusted with important matters. 凡在小事上对真理持轻率态度的人，在大事上就不能被委以信任。
 
 Until you make peace with who you are, you'll never be content with what you have. 只有与真实的自己和平相处，才能对自己所拥有的感到满足。
+
+The greatest test of courage is to bear defeat without losing heart. 接受失败而不气馁是对勇气最大的考验。

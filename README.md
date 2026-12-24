@@ -10,4 +10,4 @@ A Front-End Developer
 <!--
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Zuowendong&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
 -->
-Today is December 23, 2026, let's keep going! As the saying goes. Until you make peace with who you are, you'll never be content with what you have.
+Today is December 24, 2026, let's keep going! As the saying goes. The greatest test of courage is to bear defeat without losing heart.
