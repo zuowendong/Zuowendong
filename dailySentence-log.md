@@ -1853,3 +1853,5 @@ Whoever is careless with the truth in small matters cannot be trusted with impor
 Until you make peace with who you are, you'll never be content with what you have. 只有与真实的自己和平相处，才能对自己所拥有的感到满足。
 
 The greatest test of courage is to bear defeat without losing heart. 接受失败而不气馁是对勇气最大的考验。
+
+You're only here for a short visit. Don't hurry; don't worry. And be sure to smell the flowers along the way. 你只是到这作短暂停留而已，不要匆忙，不要忧愁，务必要去感受下沿途的花香。
