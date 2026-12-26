@@ -1855,3 +1855,5 @@ Until you make peace with who you are, you'll never be content with what you hav
 The greatest test of courage is to bear defeat without losing heart. 接受失败而不气馁是对勇气最大的考验。
 
 You're only here for a short visit. Don't hurry; don't worry. And be sure to smell the flowers along the way. 你只是到这作短暂停留而已，不要匆忙，不要忧愁，务必要去感受下沿途的花香。
+
+Faith doesn't mean you never doubt. It only means you never act upon your doubts. 拥有信念并不代表毫无疑虑，它只意味着你从不带着疑虑行事。
