@@ -1859,3 +1859,5 @@ You're only here for a short visit. Don't hurry; don't worry. And be sure to sme
 Faith doesn't mean you never doubt. It only means you never act upon your doubts. 拥有信念并不代表毫无疑虑，它只意味着你从不带着疑虑行事。
 
 Marriage is not a ritual or an end. It is a long, intricate, intimate dance together and nothing matters more than your own sense of balance and your choice of partner. 婚姻不是仪式也不是终结，而是一支漫长、复杂、亲密的共舞。最重要的是你自己的平衡感和对舞伴的选择。
+
+Travel and change of place impart new vigor to the mind. 去新的地方旅行，能让思维焕发新的活力。
