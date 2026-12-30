@@ -1863,3 +1863,5 @@ Marriage is not a ritual or an end. It is a long, intricate, intimate dance toge
 Travel and change of place impart new vigor to the mind. 去新的地方旅行，能让思维焕发新的活力。
 
 The real test of good manners is to be able to put up with bad manners pleasantly. 对礼貌真正的考验在于能否愉快地忍受粗鲁。
+
+Knowing is not enough; we must apply. Willing is not enough; we must do. 获得知识并不够，还要去应用；立下志向也不够，还要去行动。
