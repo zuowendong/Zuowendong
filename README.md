@@ -10,4 +10,4 @@ A Front-End Developer
 <!--
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Zuowendong&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
 -->
-Today is December 30, 2026, let's keep going! As the saying goes. Knowing is not enough; we must apply. Willing is not enough; we must do.
+Today is December 31, 2026, let's keep going! As the saying goes. In every walk with nature, one receives far more than he seeks.

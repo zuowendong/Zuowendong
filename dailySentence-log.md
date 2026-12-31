@@ -1865,3 +1865,5 @@ Travel and change of place impart new vigor to the mind. 去新的地方旅行�
 The real test of good manners is to be able to put up with bad manners pleasantly. 对礼貌真正的考验在于能否愉快地忍受粗鲁。
 
 Knowing is not enough; we must apply. Willing is not enough; we must do. 获得知识并不够，还要去应用；立下志向也不够，还要去行动。
+
+In every walk with nature, one receives far more than he seeks. 每一次与自然同行，都会有意外的收获。
