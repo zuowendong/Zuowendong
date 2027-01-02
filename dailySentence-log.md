@@ -1869,3 +1869,5 @@ Knowing is not enough; we must apply. Willing is not enough; we must do. 获得�
 In every walk with nature, one receives far more than he seeks. 每一次与自然同行，都会有意外的收获。
 
 If everything was perfect, you would never learn and you would never grow. 如果一切皆完美，你就永远不会学到东西，永远不会成长。
+
+A child is not a vase to be filled, but a fire to be lit. 孩子不是要装满的瓶子，而是等着点着的火焰。

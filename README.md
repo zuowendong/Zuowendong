@@ -10,4 +10,4 @@ A Front-End Developer
 <!--
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Zuowendong&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
 -->
-Today is January 1, 2027, let's keep going! As the saying goes. If everything was perfect, you would never learn and you would never grow.
+Today is January 2, 2027, let's keep going! As the saying goes. A child is not a vase to be filled, but a fire to be lit.
